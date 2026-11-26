@@ -1,0 +1,100 @@
+{
+  "shop": {
+    "name": "Оптовый склад «Демо»",
+    "currency": "лей",
+    "min_order": 200,
+    "delivery_fee": 50,
+    "free_delivery_from": 700
+  },
+  "categories": [
+    {"id": "bread", "name": "Хлеб", "emoji": "🍞"},
+    {"id": "dairy", "name": "Молочное и яйца", "emoji": "🥛"},
+    {"id": "meat", "name": "Мясо и птица", "emoji": "🍗"},
+    {"id": "sausage", "name": "Колбасы", "emoji": "🥓"},
+    {"id": "veg", "name": "Овощи и фрукты", "emoji": "🥔"},
+    {"id": "grain", "name": "Крупы и макароны", "emoji": "🌾"},
+    {"id": "grocery", "name": "Бакалея", "emoji": "🧂"},
+    {"id": "canned", "name": "Консервы", "emoji": "🥫"},
+    {"id": "drinks", "name": "Напитки", "emoji": "🧃"},
+    {"id": "sweets", "name": "К чаю", "emoji": "🍪"},
+    {"id": "home", "name": "Для дома", "emoji": "🧻"}
+  ],
+  "products": [
+    {"id": 1,  "cat": "bread",   "emoji": "🍞", "name": "Хлеб белый нарезной", "unit": "400 г", "price": 9},
+    {"id": 2,  "cat": "bread",   "emoji": "🍞", "name": "Хлеб ржаной", "unit": "500 г", "price": 11},
+    {"id": 3,  "cat": "bread",   "emoji": "🥖", "name": "Батон", "unit": "350 г", "price": 8},
+    {"id": 4,  "cat": "bread",   "emoji": "🫓", "name": "Лаваш тонкий", "unit": "3 шт", "price": 14},
+
+    {"id": 10, "cat": "dairy",   "emoji": "🥛", "name": "Молоко 2,5%", "unit": "1 л", "price": 22},
+    {"id": 11, "cat": "dairy",   "emoji": "🥛", "name": "Кефир 2,5%", "unit": "1 л", "price": 21},
+    {"id": 12, "cat": "dairy",   "emoji": "🥣", "name": "Сметана 20%", "unit": "400 г", "price": 26},
+    {"id": 13, "cat": "dairy",   "emoji": "🧀", "name": "Творог 9%", "unit": "400 г", "price": 38},
+    {"id": 14, "cat": "dairy",   "emoji": "🧈", "name": "Масло сливочное 82%", "unit": "200 г", "price": 45},
+    {"id": 15, "cat": "dairy",   "emoji": "🧀", "name": "Брынза овечья", "unit": "1 кг", "price": 115, "weight": true},
+    {"id": 16, "cat": "dairy",   "emoji": "🧀", "name": "Сыр твёрдый", "unit": "1 кг", "price": 160, "weight": true},
+    {"id": 17, "cat": "dairy",   "emoji": "🥚", "name": "Яйца куриные С1", "unit": "10 шт", "price": 32},
+    {"id": 18, "cat": "dairy",   "emoji": "🥛", "name": "Йогурт питьевой", "unit": "500 г", "price": 19},
+
+    {"id": 20, "cat": "meat",    "emoji": "🍗", "name": "Курица тушка охлаждённая", "unit": "1 кг", "price": 62, "weight": true},
+    {"id": 21, "cat": "meat",    "emoji": "🍗", "name": "Куриное филе", "unit": "1 кг", "price": 95, "weight": true},
+    {"id": 22, "cat": "meat",    "emoji": "🍗", "name": "Окорочка куриные", "unit": "1 кг", "price": 58, "weight": true},
+    {"id": 23, "cat": "meat",    "emoji": "🥩", "name": "Свинина шея", "unit": "1 кг", "price": 135, "weight": true},
+    {"id": 24, "cat": "meat",    "emoji": "🥩", "name": "Фарш свино-говяжий", "unit": "1 кг", "price": 110, "weight": true},
+    {"id": 25, "cat": "meat",    "emoji": "🥟", "name": "Пельмени домашние", "unit": "800 г", "price": 65},
+
+    {"id": 30, "cat": "sausage", "emoji": "🥓", "name": "Колбаса варёная «Докторская»", "unit": "1 кг", "price": 120, "weight": true},
+    {"id": 31, "cat": "sausage", "emoji": "🌭", "name": "Сосиски молочные", "unit": "1 кг", "price": 98, "weight": true},
+    {"id": 32, "cat": "sausage", "emoji": "🥓", "name": "Колбаса сырокопчёная", "unit": "300 г", "price": 72},
+    {"id": 33, "cat": "sausage", "emoji": "🥓", "name": "Бекон копчёный", "unit": "200 г", "price": 48},
+
+    {"id": 40, "cat": "veg",     "emoji": "🥔", "name": "Картофель", "unit": "1 кг", "price": 9, "weight": true},
+    {"id": 41, "cat": "veg",     "emoji": "🧅", "name": "Лук репчатый", "unit": "1 кг", "price": 8, "weight": true},
+    {"id": 42, "cat": "veg",     "emoji": "🥕", "name": "Морковь", "unit": "1 кг", "price": 9, "weight": true},
+    {"id": 43, "cat": "veg",     "emoji": "🥬", "name": "Капуста белокочанная", "unit": "1 кг", "price": 7, "weight": true},
+    {"id": 44, "cat": "veg",     "emoji": "🍅", "name": "Помидоры", "unit": "1 кг", "price": 35, "weight": true},
+    {"id": 45, "cat": "veg",     "emoji": "🥒", "name": "Огурцы", "unit": "1 кг", "price": 30, "weight": true},
+    {"id": 46, "cat": "veg",     "emoji": "🍎", "name": "Яблоки", "unit": "1 кг", "price": 14, "weight": true},
+    {"id": 47, "cat": "veg",     "emoji": "🍌", "name": "Бананы", "unit": "1 кг", "price": 32, "weight": true},
+    {"id": 48, "cat": "veg",     "emoji": "🍊", "name": "Апельсины", "unit": "1 кг", "price": 30, "weight": true},
+    {"id": 49, "cat": "veg",     "emoji": "🍋", "name": "Лимоны", "unit": "1 кг", "price": 45, "weight": true},
+
+    {"id": 50, "cat": "grain",   "emoji": "🌾", "name": "Гречка", "unit": "1 кг", "price": 34},
+    {"id": 51, "cat": "grain",   "emoji": "🍚", "name": "Рис круглозёрный", "unit": "1 кг", "price": 28},
+    {"id": 52, "cat": "grain",   "emoji": "🌽", "name": "Кукурузная мука (для мамалыги)", "unit": "1 кг", "price": 14},
+    {"id": 53, "cat": "grain",   "emoji": "🌾", "name": "Овсяные хлопья", "unit": "800 г", "price": 22},
+    {"id": 54, "cat": "grain",   "emoji": "🍝", "name": "Макароны спагетти", "unit": "500 г", "price": 17},
+    {"id": 55, "cat": "grain",   "emoji": "🍝", "name": "Макароны рожки", "unit": "800 г", "price": 22},
+    {"id": 56, "cat": "grain",   "emoji": "🫘", "name": "Фасоль белая", "unit": "1 кг", "price": 36},
+
+    {"id": 60, "cat": "grocery", "emoji": "🌾", "name": "Мука пшеничная в/с", "unit": "2 кг", "price": 26},
+    {"id": 61, "cat": "grocery", "emoji": "🍬", "name": "Сахар", "unit": "1 кг", "price": 19},
+    {"id": 62, "cat": "grocery", "emoji": "🧂", "name": "Соль", "unit": "1 кг", "price": 6},
+    {"id": 63, "cat": "grocery", "emoji": "🌻", "name": "Масло подсолнечное", "unit": "1 л", "price": 32},
+    {"id": 64, "cat": "grocery", "emoji": "🥫", "name": "Майонез 67%", "unit": "400 г", "price": 27},
+    {"id": 65, "cat": "grocery", "emoji": "🥫", "name": "Кетчуп", "unit": "450 г", "price": 24},
+    {"id": 66, "cat": "grocery", "emoji": "🍯", "name": "Мёд цветочный", "unit": "500 г", "price": 75},
+
+    {"id": 70, "cat": "canned",  "emoji": "🐟", "name": "Тушёнка говяжья", "unit": "325 г", "price": 42},
+    {"id": 71, "cat": "canned",  "emoji": "🐟", "name": "Сардина в масле", "unit": "240 г", "price": 25},
+    {"id": 72, "cat": "canned",  "emoji": "🌽", "name": "Кукуруза консервированная", "unit": "340 г", "price": 19},
+    {"id": 73, "cat": "canned",  "emoji": "🫛", "name": "Горошек зелёный", "unit": "400 г", "price": 18},
+    {"id": 74, "cat": "canned",  "emoji": "🥒", "name": "Огурцы маринованные", "unit": "720 мл", "price": 33},
+
+    {"id": 80, "cat": "drinks",  "emoji": "💧", "name": "Вода негазированная", "unit": "2 л", "price": 10},
+    {"id": 81, "cat": "drinks",  "emoji": "💧", "name": "Вода минеральная газ.", "unit": "1,5 л", "price": 11},
+    {"id": 82, "cat": "drinks",  "emoji": "🧃", "name": "Сок яблочный", "unit": "1 л", "price": 24},
+    {"id": 83, "cat": "drinks",  "emoji": "🥤", "name": "Газировка кола", "unit": "2 л", "price": 28},
+    {"id": 84, "cat": "drinks",  "emoji": "🍵", "name": "Чай чёрный, 100 пакетиков", "unit": "200 г", "price": 45},
+    {"id": 85, "cat": "drinks",  "emoji": "☕", "name": "Кофе растворимый", "unit": "100 г", "price": 85},
+
+    {"id": 90, "cat": "sweets",  "emoji": "🍪", "name": "Печенье сахарное", "unit": "500 г", "price": 28},
+    {"id": 91, "cat": "sweets",  "emoji": "🍫", "name": "Шоколад молочный", "unit": "90 г", "price": 22},
+    {"id": 92, "cat": "sweets",  "emoji": "🍬", "name": "Конфеты ассорти", "unit": "1 кг", "price": 95, "weight": true},
+    {"id": 93, "cat": "sweets",  "emoji": "🧇", "name": "Вафли", "unit": "300 г", "price": 19},
+
+    {"id": 100, "cat": "home",   "emoji": "🧻", "name": "Туалетная бумага", "unit": "8 рул.", "price": 45},
+    {"id": 101, "cat": "home",   "emoji": "🧽", "name": "Средство для посуды", "unit": "500 мл", "price": 26},
+    {"id": 102, "cat": "home",   "emoji": "🧼", "name": "Мыло туалетное", "unit": "4 шт", "price": 30},
+    {"id": 103, "cat": "home",   "emoji": "🗑️", "name": "Пакеты для мусора 60 л", "unit": "20 шт", "price": 22}
+  ]
+}
